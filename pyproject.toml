@@ -1,0 +1,25 @@
+[project]
+name = "langchain-clinical-trial-analyzer"
+version = "0.1.0"
+description = "Clinical trail document analyzer demo project using langchain"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "langchain",
+    "langchain-openai",
+    "langchain-community",
+    "langchain-google-genai",
+    "pypdf",
+    "faiss-cpu",
+    "openai",
+    "google-generativeai",
+    "tiktoken",
+    "pydantic",
+    "python-dotenv"
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest"
+]
